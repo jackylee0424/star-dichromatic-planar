@@ -1,4 +1,4 @@
-# Hochstättler–Steiner's planar star dichromatic conjecture is false for digirth 6, 7 and 8
+# Hochstättler–Steiner's planar star dichromatic conjecture is false for every digirth g ≥ 6
 
 W. Hochstättler and R. Steiner, *The star dichromatic number*,
 [arXiv:1809.00142](https://arxiv.org/abs/1809.00142) (v3, 27 Apr 2019), **Conjecture 2**
@@ -14,12 +14,17 @@ and their open question in §5:
 (They add that they know no example attaining equality for g ≥ 4.) We use the numbering of
 arXiv v3 throughout; in the journal version, Theorem 5 is Theorem 10 and Lemma 1 is Lemma 12.
 
-**Result 1. Conjecture 2 is false for g = 6, 7 and 8.** For g = 6, the 56-vertex planar digraph
-H_1 of Dreyer, Pinlou and Valicov has digirth 6 and χ*(H_1) ≥ χ_f(H_1) ≥ 14/11 > 5/4. For
-g = 7 and 8, their shifted versions of H_1 give 17/14 > 6/5 and 20/17 > 7/6.
+**Result 1. Conjecture 2 is false for every g ≥ 6.**
+- **g = 6:** the 56-vertex planar digraph H_1 of Dreyer, Pinlou and Valicov has digirth 6 and
+  χ*(H_1) ≥ χ_f(H_1) ≥ 14/11 > 5/4. These are lower bounds; we do not claim 14/11 is the exact
+  value.
+- **g = 7, 8:** their shifted versions of H_1 give ≥ 17/14 > 6/5 and ≥ 20/17 > 7/6.
+- **What is machine-checked:** g = 6, 7, 8 (explicit witnesses, exact checkers, Lean).
+- **Every g ≥ 6:** follows from DPV's Theorems 40 and 48, which we use as published and have not
+  formalised. See the Corollary below.
 
-**Result 2. The answer to the §5 question is yes for 4 ≤ g ≤ 10.** Dreyer–Pinlou–Valicov's
-g-coating of the 4-cycle has digirth g and χ* = χ_f = (g−1)/(g−2).
+**Result 2. Hochstättler–Steiner's own §5 question has answer yes for 4 ≤ g ≤ 10.**
+Dreyer–Pinlou–Valicov's g-coating of the 4-cycle has digirth g and χ* = χ_f = (g−1)/(g−2).
 
 Both results are checked by a stand-alone exact checker, by two exact verifiers written blind to
 each other, and by a Lean 4 + Mathlib proof (details and one exception below).
@@ -90,13 +95,20 @@ an FVS. In ℤ_{g−1} a window of g − 2 consecutive colours is everything exc
 its preimage is V minus the class of i, which is acyclic because that class is an FVS. So c is an
 acyclic (g−1, g−2)-colouring and χ*(D) ≤ (g−1)/(g−2). Hence χ*(D) = χ_f(D) = (g−1)/(g−2).
 
-**Remark (not verified, not in Lean).** DPV's Theorem 48 shifts H_1 to a (6 + r)-coating of
-digirth 6 + r for every r ≥ 0, with 56 + 12r vertices and, by their Theorem 40, still fvs = 12. If
-that holds, then for every g ≥ 6 there is a planar digraph of digirth g with n = 12g − 16 and
-χ_f ≥ (12g−16)/(12g−28) = (3g−4)/(3g−7) > (g−1)/(g−2), because
-(3g−4)(g−2) − (3g−7)(g−1) = 1. So Conjecture 2 would fail for every g ≥ 6. We have checked only
-g = 6, 7, 8. By arithmetic on their stated formulas, DPV's other families (their Theorem 9) also
-have fvs > n/(g − 1), hence χ_f > (g−1)/(g−2), for every g ≥ 6.
+**Corollary (every g ≥ 6; relies on DPV's published Theorems 40 and 48, not formalised here).**
+- **The digraphs:** DPV's Theorem 48 shifts H_1 to a (6 + r)-coating of digirth 6 + r for every
+  r ≥ 0, with 56 + 12r vertices and, by their Theorem 40, still fvs = 12. So for every g ≥ 6
+  there is a planar digraph D_g of digirth g with n = 12g − 16.
+- **The bound:**
+  χ*(D_g) ≥ χ_f(D_g) ≥ (12g−16)/(12g−28) = (3g−4)/(3g−7), and
+  (3g−4)/(3g−7) − (g−1)/(g−2) = 1/((3g−7)(g−2)) > 0.
+- **Conclusion:** Conjecture 2 fails for every g ≥ 6.
+- **Scope:** g = 6, 7, 8 are checked explicitly and in Lean; for g ≥ 9 the statement rests on
+  DPV's theorems.
+- **Other families:** by arithmetic on their stated formulas, DPV's other families (their
+  Theorem 9) also have fvs > n/(g − 1), hence χ_f > (g−1)/(g−2), for every g ≥ 6.
+- **Thanks:** an outside reader who independently re-checked all ten graphs pointed out that
+  this deserves to be stated as a corollary.
 
 ## The witnesses
 
@@ -225,7 +237,8 @@ ALL OK: 10 witness(es) checked in 38 s
   digraphs of digirth 4 and 5, with exact χ_f on the best candidates) found nothing above the
   thresholds: the largest values found were exactly 3/2 and 4/3. The integral form (a partition
   into g − 1 FVSs) held on about 150,000 random planar digraphs. This is evidence, not proof.
-- **g ≥ 9** is not checked here; see the remark above.
+- **g ≥ 9** is not machine-checked here; it follows from DPV's Theorems 40 and 48 (Corollary
+  above).
 - **Equality for g ≥ 11** is not checked here. By DPV (Application 46 with their Theorem 40), the
   g-coating of C_4 has digirth g and fvs = 4 = n/(g − 1) for every g ≥ 4, so only a partition
   into g − 1 FVSs would be needed; we have not looked for one beyond g = 10.
