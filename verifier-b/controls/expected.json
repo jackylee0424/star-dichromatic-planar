@@ -1,0 +1,190 @@
+{
+  "cycle3": {
+    "n": 3,
+    "m": 3,
+    "status": "NOT_VIOLATED",
+    "simple": true,
+    "planar": true,
+    "digirth": 3,
+    "total": "3",
+    "max_acyclic": "2",
+    "ratio": "3/2",
+    "threshold": "2"
+  },
+  "cycle5": {
+    "n": 5,
+    "m": 5,
+    "status": "NOT_VIOLATED",
+    "simple": true,
+    "planar": true,
+    "digirth": 5,
+    "total": "5",
+    "max_acyclic": "4",
+    "ratio": "5/4",
+    "threshold": "4/3"
+  },
+  "tournament": {
+    "n": 4,
+    "m": 6,
+    "status": "NOT_VIOLATED",
+    "simple": true,
+    "planar": true,
+    "digirth": "inf",
+    "total": "4",
+    "max_acyclic": "4",
+    "ratio": "1",
+    "threshold": "2"
+  },
+  "gw_tight": {
+    "n": 10,
+    "m": 18,
+    "status": "NOT_VIOLATED",
+    "simple": true,
+    "planar": true,
+    "digirth": 3,
+    "total": "10",
+    "max_acyclic": "7",
+    "tau_lower": "3",
+    "lp_value": "2",
+    "lp_feasible": true,
+    "gap": "3/2"
+  },
+  "gw_lowered": {
+    "n": 10,
+    "m": 18,
+    "status": "INVALID",
+    "simple": true,
+    "planar": true,
+    "digirth": 3,
+    "total": "10",
+    "max_acyclic": "7",
+    "tau_lower": "3",
+    "lp_value": "3/2",
+    "lp_feasible": false,
+    "gap": "2"
+  },
+  "gw_zero": {
+    "n": 3,
+    "m": 1,
+    "status": "NOT_VIOLATED",
+    "simple": true,
+    "planar": true,
+    "digirth": "inf",
+    "total": "3",
+    "max_acyclic": "3",
+    "tau_lower": "0",
+    "lp_value": "0",
+    "lp_feasible": true,
+    "gap": null
+  },
+  "k33": {
+    "n": 6,
+    "m": 9,
+    "status": "INVALID",
+    "simple": true,
+    "planar": false,
+    "digirth": "inf"
+  },
+  "two_cycle": {
+    "n": 2,
+    "m": 2,
+    "status": "INVALID",
+    "simple": false
+  },
+  "loop": {
+    "n": 2,
+    "m": 1,
+    "status": "INVALID",
+    "simple": false
+  },
+  "duplicate": {
+    "n": 2,
+    "m": 2,
+    "status": "INVALID",
+    "simple": false
+  },
+  "planted12": {
+    "n": 12,
+    "m": 30,
+    "status": "NOT_VIOLATED",
+    "simple": true,
+    "planar": true,
+    "digirth": 3,
+    "total": "64/3",
+    "max_acyclic": "19",
+    "ratio": "64/57",
+    "threshold": "2"
+  },
+  "planted16": {
+    "n": 16,
+    "m": 42,
+    "status": "NOT_VIOLATED",
+    "simple": true,
+    "planar": true,
+    "digirth": 3,
+    "total": "21",
+    "max_acyclic": "56/3",
+    "ratio": "9/8",
+    "threshold": "2"
+  },
+  "cylinder20": {
+    "n": 20,
+    "m": 33,
+    "status": "NOT_VIOLATED",
+    "simple": true,
+    "planar": true,
+    "digirth": 6,
+    "total": "80/3",
+    "max_acyclic": "77/3",
+    "ratio": "80/77",
+    "threshold": "5/4"
+  },
+  "cylinder40": {
+    "n": 40,
+    "m": 76,
+    "simple": true,
+    "planar": true,
+    "digirth": 4,
+    "total": "157/3",
+    "max_acyclic": "145/3",
+    "ratio": "157/145",
+    "threshold": "3/2",
+    "status": "NOT_VIOLATED"
+  },
+  "cylinder56": {
+    "n": 56,
+    "m": 104,
+    "simple": true,
+    "planar": true,
+    "digirth": 6,
+    "total": "56",
+    "max_acyclic": "53",
+    "ratio": "56/53",
+    "threshold": "5/4",
+    "status": "NOT_VIOLATED"
+  },
+  "cylinder80": {
+    "n": 80,
+    "m": 145,
+    "simple": true,
+    "planar": true,
+    "digirth": 6,
+    "total": "80",
+    "max_acyclic": "73",
+    "ratio": "80/73",
+    "threshold": "5/4",
+    "status": "NOT_VIOLATED"
+  },
+  "grid80": {
+    "n": 80,
+    "m": 142,
+    "simple": true,
+    "planar": true,
+    "digirth": 4,
+    "total": "80",
+    "max_acyclic": "60",
+    "ratio": "4/3",
+    "threshold": "3/2",
+    "status": "NOT_VIOLATED"
+  }
+}

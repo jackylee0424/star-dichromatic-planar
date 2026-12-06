@@ -1,0 +1,1 @@
+150 cases, nmax 18, seed 2: 0 mismatches; statuses [('INVALID', 68), ('NOT_VIOLATED', 82)]; 8.5 s

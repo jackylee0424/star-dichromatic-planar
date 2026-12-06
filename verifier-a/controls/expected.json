@@ -1,0 +1,816 @@
+{
+ "bad_all_zero": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_all_zero.json",
+  "why": "must be rejected"
+ },
+ "bad_arc_range": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_arc_range.json",
+  "why": "must be rejected"
+ },
+ "bad_arc_shape": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_arc_shape.json",
+  "why": "must be rejected"
+ },
+ "bad_claim": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_claim.json",
+  "why": "must be rejected"
+ },
+ "bad_decimal_string": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_decimal_string.json",
+  "why": "must be rejected"
+ },
+ "bad_duplicate_key": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_duplicate_key.json",
+  "why": "must be rejected"
+ },
+ "bad_float_weight": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_float_weight.json",
+  "why": "must be rejected"
+ },
+ "bad_g_2": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_g_2.json",
+  "why": "must be rejected"
+ },
+ "bad_g_string": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_g_string.json",
+  "why": "must be rejected"
+ },
+ "bad_gw_fractional_weight": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_gw_fractional_weight.json",
+  "why": "must be rejected"
+ },
+ "bad_gw_lp_float": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_gw_lp_float.json",
+  "why": "must be rejected"
+ },
+ "bad_gw_lp_length": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_gw_lp_length.json",
+  "why": "must be rejected"
+ },
+ "bad_gw_missing_lp": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_gw_missing_lp.json",
+  "why": "must be rejected"
+ },
+ "bad_gw_with_g": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_gw_with_g.json",
+  "why": "must be rejected"
+ },
+ "bad_hs_missing_g": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_hs_missing_g.json",
+  "why": "must be rejected"
+ },
+ "bad_hs_with_lp_point": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_hs_with_lp_point.json",
+  "why": "must be rejected"
+ },
+ "bad_int_weight_json": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_int_weight_json.json",
+  "why": "must be rejected"
+ },
+ "bad_n_bool": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_n_bool.json",
+  "why": "must be rejected"
+ },
+ "bad_n_zero": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_n_zero.json",
+  "why": "must be rejected"
+ },
+ "bad_negative_weight": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_negative_weight.json",
+  "why": "must be rejected"
+ },
+ "bad_not_json": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_not_json.json",
+  "why": "must be rejected"
+ },
+ "bad_unknown_key": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_unknown_key.json",
+  "why": "must be rejected"
+ },
+ "bad_weight_count": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_weight_count.json",
+  "why": "must be rejected"
+ },
+ "bad_zero_denominator": {
+  "args": [],
+  "expect": {
+   "status": "INVALID"
+  },
+  "file": "bad_zero_denominator.json",
+  "why": "must be rejected"
+ },
+ "c12_uniform_g12": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 12,
+   "m": 12,
+   "max_acyclic": "11",
+   "n": 12,
+   "planar": true,
+   "ratio": "12/11",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "11/10",
+   "total": "12"
+  },
+  "file": "c12_uniform_g12.json",
+  "why": "C_k: dropping one vertex is necessary and sufficient"
+ },
+ "c3_c4_disjoint_g3": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "m": 7,
+   "max_acyclic": "5",
+   "n": 7,
+   "planar": true,
+   "ratio": "7/5",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "2",
+   "total": "7"
+  },
+  "file": "c3_c4_disjoint_g3.json",
+  "why": "M adds over components: 2 + 3"
+ },
+ "c3_g4_digirth_too_small": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "m": 3,
+   "max_acyclic": "2",
+   "n": 3,
+   "planar": true,
+   "ratio": "3/2",
+   "simple": true,
+   "status": "INVALID",
+   "threshold": "3/2",
+   "total": "3"
+  },
+  "file": "c3_g4_digirth_too_small.json",
+  "why": "digirth 3 < g = 4"
+ },
+ "c3_test_threshold_4_3": {
+  "args": [
+   "--test-threshold",
+   "4/3"
+  ],
+  "expect": {
+   "TEST_THRESHOLD_NOT_SPEC": true,
+   "_bruteforce": true,
+   "digirth": 3,
+   "m": 3,
+   "max_acyclic": "2",
+   "n": 3,
+   "planar": true,
+   "ratio": "3/2",
+   "simple": true,
+   "status": "VIOLATED",
+   "threshold": "4/3",
+   "total": "3"
+  },
+  "file": "c3_test_threshold_4_3.json",
+  "why": "exercises the VIOLATED branch with a test-only threshold"
+ },
+ "c3_uniform_g3": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "m": 3,
+   "max_acyclic": "2",
+   "n": 3,
+   "planar": true,
+   "ratio": "3/2",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "2",
+   "total": "3"
+  },
+  "file": "c3_uniform_g3.json",
+  "why": "C_k: dropping one vertex is necessary and sufficient"
+ },
+ "c3_uniform_g3_spec": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "m": 3,
+   "max_acyclic": "2",
+   "n": 3,
+   "planar": true,
+   "ratio": "3/2",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "2",
+   "total": "3"
+  },
+  "file": "c3_uniform_g3_spec.json",
+  "why": "SPEC control: M = 2, ratio 3/2"
+ },
+ "c4_g5_digirth_too_small": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 4,
+   "m": 4,
+   "max_acyclic": "3",
+   "n": 4,
+   "planar": true,
+   "ratio": "4/3",
+   "simple": true,
+   "status": "INVALID",
+   "threshold": "4/3",
+   "total": "4"
+  },
+  "file": "c4_g5_digirth_too_small.json",
+  "why": "digirth 4 < g = 5"
+ },
+ "c4_uniform_g4": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 4,
+   "m": 4,
+   "max_acyclic": "3",
+   "n": 4,
+   "planar": true,
+   "ratio": "4/3",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "3/2",
+   "total": "4"
+  },
+  "file": "c4_uniform_g4.json",
+  "why": "C_k: dropping one vertex is necessary and sufficient"
+ },
+ "c5_uniform_g5": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 5,
+   "m": 5,
+   "max_acyclic": "4",
+   "n": 5,
+   "planar": true,
+   "ratio": "5/4",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "4/3",
+   "total": "5"
+  },
+  "file": "c5_uniform_g5.json",
+  "why": "C_k: dropping one vertex is necessary and sufficient"
+ },
+ "c5_weighted_g5": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 5,
+   "m": 5,
+   "max_acyclic": "19/2",
+   "n": 5,
+   "planar": true,
+   "ratio": "20/19",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "4/3",
+   "total": "10"
+  },
+  "file": "c5_weighted_g5.json",
+  "why": "drop the lightest vertex (1/2)"
+ },
+ "c6_uniform_g6": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 6,
+   "m": 6,
+   "max_acyclic": "5",
+   "n": 6,
+   "planar": true,
+   "ratio": "6/5",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "5/4",
+   "total": "6"
+  },
+  "file": "c6_uniform_g6.json",
+  "why": "C_k: dropping one vertex is necessary and sufficient"
+ },
+ "c8_uniform_g8": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 8,
+   "m": 8,
+   "max_acyclic": "7",
+   "n": 8,
+   "planar": true,
+   "ratio": "8/7",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "7/6",
+   "total": "8"
+  },
+  "file": "c8_uniform_g8.json",
+  "why": "C_k: dropping one vertex is necessary and sufficient"
+ },
+ "cyl3x6_face_cyclic_g3": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "m": 42,
+   "max_acyclic": "35",
+   "n": 18,
+   "planar": true,
+   "ratio": "9/7",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "2",
+   "total": "45"
+  },
+  "file": "cyl3x6_face_cyclic_g3.json",
+  "why": "triangulated annulus; brute force"
+ },
+ "grid4x4_face_cyclic_g4": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 4,
+   "m": 24,
+   "max_acyclic": "12",
+   "n": 16,
+   "planar": true,
+   "ratio": "4/3",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "3/2",
+   "total": "16"
+  },
+  "file": "grid4x4_face_cyclic_g4.json",
+  "why": "all 9 squares directed; values by brute force"
+ },
+ "gw_k4_triangles_heavy_x": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "gap": "3/2",
+   "lp_feasible": true,
+   "lp_value": "2",
+   "m": 18,
+   "max_acyclic": "31",
+   "min_cycle_x": "1",
+   "n": 10,
+   "planar": true,
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "tau_lower": "3",
+   "total": "34"
+  },
+  "file": "gw_k4_triangles_heavy_x.json",
+  "why": "same with heavy degree-2 vertices"
+ },
+ "gw_k4_triangles_infeasible": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "gap": "12/7",
+   "lp_feasible": false,
+   "lp_value": "7/4",
+   "m": 18,
+   "max_acyclic": "7",
+   "min_cycle_x": "3/4",
+   "n": 10,
+   "planar": true,
+   "simple": true,
+   "status": "INVALID",
+   "tau_lower": "3",
+   "total": "10"
+  },
+  "file": "gw_k4_triangles_infeasible.json",
+  "why": "x lowered on vertex 0: triangle 0, 1, x has x-weight 3/4 < 1"
+ },
+ "gw_k4_triangles_negative_x": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "gap": "3/4",
+   "lp_feasible": false,
+   "lp_value": "4",
+   "m": 18,
+   "max_acyclic": "7",
+   "min_cycle_x": null,
+   "n": 10,
+   "planar": true,
+   "simple": true,
+   "status": "INVALID",
+   "tau_lower": "3",
+   "total": "10"
+  },
+  "file": "gw_k4_triangles_negative_x.json",
+  "why": "x < 0"
+ },
+ "gw_k4_triangles_test_threshold": {
+  "args": [
+   "--test-threshold",
+   "4/3"
+  ],
+  "expect": {
+   "TEST_THRESHOLD_NOT_SPEC": true,
+   "_bruteforce": true,
+   "digirth": 3,
+   "gap": "3/2",
+   "lp_feasible": true,
+   "lp_value": "2",
+   "m": 18,
+   "max_acyclic": "7",
+   "min_cycle_x": "1",
+   "n": 10,
+   "planar": true,
+   "simple": true,
+   "status": "VIOLATED",
+   "tau_lower": "3",
+   "threshold": "4/3",
+   "total": "10"
+  },
+  "file": "gw_k4_triangles_test_threshold.json",
+  "why": "exercises the gw VIOLATED branch with a test-only threshold"
+ },
+ "gw_k4_triangles_uniform": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "gap": "3/2",
+   "lp_feasible": true,
+   "lp_value": "2",
+   "m": 18,
+   "max_acyclic": "7",
+   "min_cycle_x": "1",
+   "n": 10,
+   "planar": true,
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "tau_lower": "3",
+   "threshold": "3/2",
+   "total": "10"
+  },
+  "file": "gw_k4_triangles_uniform.json",
+  "why": "tau = 3 (any 2 of the 4 hubs leave a triangle), x = 1/2 on hubs is feasible (every cycle uses 2 hubs), the 1/3 packing on the 6 triangles shows tau* = 2: gap exactly 3/2, not > 3/2"
+ },
+ "hs_k4_triangles_uniform_g3": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "m": 18,
+   "max_acyclic": "7",
+   "n": 10,
+   "planar": true,
+   "ratio": "10/7",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "2",
+   "total": "10"
+  },
+  "file": "hs_k4_triangles_uniform_g3.json",
+  "why": "M = 10 - tau = 7"
+ },
+ "k33_cyclic_gw": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 4,
+   "gap": "1/3",
+   "lp_feasible": true,
+   "lp_value": "3",
+   "m": 9,
+   "max_acyclic": "5",
+   "min_cycle_x": "2",
+   "n": 6,
+   "planar": false,
+   "simple": true,
+   "status": "INVALID",
+   "tau_lower": "1",
+   "total": "6"
+  },
+  "file": "k33_cyclic_gw.json",
+  "why": "K3,3"
+ },
+ "k33_cyclic_hs_g4": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 4,
+   "m": 9,
+   "max_acyclic": "5",
+   "n": 6,
+   "planar": false,
+   "ratio": "6/5",
+   "simple": true,
+   "status": "INVALID",
+   "threshold": "3/2",
+   "total": "6"
+  },
+  "file": "k33_cyclic_hs_g4.json",
+  "why": "K3,3 orientation (SPEC control)"
+ },
+ "k33_subdivided_hs_g4": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 8,
+   "m": 18,
+   "max_acyclic": "14",
+   "n": 15,
+   "planar": false,
+   "ratio": "15/14",
+   "simple": true,
+   "status": "INVALID",
+   "threshold": "3/2",
+   "total": "15"
+  },
+  "file": "k33_subdivided_hs_g4.json",
+  "why": "subdivided K3,3"
+ },
+ "loop": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "m": 2,
+   "n": 2,
+   "simple": false,
+   "status": "INVALID"
+  },
+  "file": "loop.json",
+  "why": "loop"
+ },
+ "repeated_arc": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "m": 3,
+   "n": 3,
+   "simple": false,
+   "status": "INVALID"
+  },
+  "file": "repeated_arc.json",
+  "why": "multi-arc"
+ },
+ "single_vertex": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": "inf",
+   "m": 0,
+   "max_acyclic": "1",
+   "n": 1,
+   "planar": true,
+   "ratio": "1",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "2",
+   "total": "1"
+  },
+  "file": "single_vertex.json",
+  "why": "acyclic"
+ },
+ "tri4x4_face_cyclic_g3": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "m": 33,
+   "max_acyclic": "25",
+   "n": 16,
+   "planar": true,
+   "ratio": "31/25",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "2",
+   "total": "31"
+  },
+  "file": "tri4x4_face_cyclic_g3.json",
+  "why": "all 18 triangles directed; brute force"
+ },
+ "tri4x4_gw_half": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": 3,
+   "gap": "5/8",
+   "lp_feasible": true,
+   "lp_value": "8",
+   "m": 33,
+   "max_acyclic": "11",
+   "min_cycle_x": "3/2",
+   "n": 16,
+   "planar": true,
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "tau_lower": "5",
+   "total": "16"
+  },
+  "file": "tri4x4_gw_half.json",
+  "why": "x = 1/2 everywhere is feasible (digirth 3); gap by brute force"
+ },
+ "tt4_gw_zero_lp": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": "inf",
+   "gap": null,
+   "lp_feasible": true,
+   "lp_value": "0",
+   "m": 6,
+   "max_acyclic": "4",
+   "min_cycle_x": null,
+   "n": 4,
+   "planar": true,
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "tau_lower": "0",
+   "total": "4"
+  },
+  "file": "tt4_gw_zero_lp.json",
+  "why": "acyclic: tau = 0 and x = 0 is feasible; gap undefined"
+ },
+ "tt4_uniform_g5": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": "inf",
+   "m": 6,
+   "max_acyclic": "4",
+   "n": 4,
+   "planar": true,
+   "ratio": "1",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "4/3",
+   "total": "4"
+  },
+  "file": "tt4_uniform_g5.json",
+  "why": "acyclic"
+ },
+ "tt4_weighted_g3": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": "inf",
+   "m": 6,
+   "max_acyclic": "86/21",
+   "n": 4,
+   "planar": true,
+   "ratio": "1",
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "threshold": "2",
+   "total": "86/21"
+  },
+  "file": "tt4_weighted_g3.json",
+  "why": "acyclic"
+ },
+ "tt5_nonplanar": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "digirth": "inf",
+   "m": 10,
+   "max_acyclic": "5",
+   "n": 5,
+   "planar": false,
+   "ratio": "1",
+   "simple": true,
+   "status": "INVALID",
+   "threshold": "2",
+   "total": "5"
+  },
+  "file": "tt5_nonplanar.json",
+  "why": "underlying K5"
+ },
+ "two_cycle": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "m": 3,
+   "n": 3,
+   "simple": false,
+   "status": "INVALID"
+  },
+  "file": "two_cycle.json",
+  "why": "u -> v and v -> u (SPEC control)"
+ },
+ "two_cycle_gw": {
+  "args": [],
+  "expect": {
+   "_bruteforce": true,
+   "m": 2,
+   "n": 2,
+   "simple": false,
+   "status": "INVALID"
+  },
+  "file": "two_cycle_gw.json",
+  "why": "2-cycle"
+ }
+}

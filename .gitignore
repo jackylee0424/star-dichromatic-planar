@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Lean / Lake build outputs and downloaded packages
+lean/.lake/
+lean/build/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

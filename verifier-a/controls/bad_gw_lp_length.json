@@ -1,0 +1,1 @@
+{"claim": "gw-dfvs-violation", "n": 3, "arcs": [[0, 1], [1, 2], [2, 0]], "weights": ["1", "1", "1"], "lp_point": ["1", "0"]}
